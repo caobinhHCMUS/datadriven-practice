@@ -8,6 +8,7 @@ Scored work from [DataDriven](https://datadriven.io/u/mellow_wren_9953), committ
 
 | Problem | Domain | Difficulty | Solved |
 |---|---|---|---|
+| [The Longest Wait](./practice/sql/the-longest-wait) | SQL | Easy | 2026-12-26 |
 | [The Flagged Months](./practice/sql/the-flagged-months) | SQL | Easy | 2026-12-26 |
 | [The Crown Jewels](./practice/sql/the-crown-jewels) | SQL | Easy | 2026-12-26 |
 | [Bronze Medal](./practice/sql/bronze-medal) | SQL | Medium | 2026-12-26 |
